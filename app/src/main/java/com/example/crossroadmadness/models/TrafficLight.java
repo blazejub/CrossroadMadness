@@ -2,17 +2,20 @@
 package com.example.crossroadmadness.models;
 
 public class TrafficLight {
-    private boolean green;
 
-    public TrafficLight(boolean green) {
-        this.green = green;
+    public enum LightState {
+        RED,
+        YELLOW,
+        GREEN
     }
-
-    public boolean isGreen() {
-        return green;
+    private LightState state;
+    public TrafficLight(LightState state) {
+        this.state = state;
     }
-
-    public void setGreen(boolean green) {
-        this.green = green;
+    public LightState getState() {
+        return state;
+    }
+    public void setState(LightState state) {
+        this.state = state;
     }
 }
